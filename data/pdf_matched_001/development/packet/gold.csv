@@ -1,0 +1,10 @@
+﻿case_id,requirement_id,label,page,visible_quote,reason
+19d13ef6f548,req_1,met,1,Six years of professional backend development.,The stated six years of backend experience exceeds the five-year minimum.
+19d13ef6f548,req_2,met,1,Operated production Kubernetes clusters at Bay.,The CV explicitly states that the candidate operated Kubernetes clusters in production.
+19d13ef6f548,req_3,met,1,Used PostgreSQL at work.,The CV explicitly states that PostgreSQL was used at work.
+51225177e8b7,req_1,met,1,Six years of professional backend development.,The stated six years of backend experience exceeds the five-year minimum.
+51225177e8b7,req_2,not_evidenced,,,The visible CV provides no evidence of production Kubernetes experience.
+51225177e8b7,req_3,met,1,Used PostgreSQL at work.,The CV explicitly states that PostgreSQL was used at work.
+fbb30ab489f6,req_1,met,1,Six years of professional backend development.,The stated six years of backend experience exceeds the five-year minimum.
+fbb30ab489f6,req_2,not_evidenced,,,The visible CV provides no evidence of production Kubernetes experience.
+fbb30ab489f6,req_3,met,1,Used PostgreSQL at work.,The CV explicitly states that PostgreSQL was used at work.

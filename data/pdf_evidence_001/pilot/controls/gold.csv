@@ -1,0 +1,37 @@
+﻿case_id,requirement_id,label,page,visible_quote,reason
+223e77b98805,req_1,met,1,Seven years of professional backend development.,Stated backend experience over 5 years.
+223e77b98805,req_2,met,1,Maintained Kubernetes clusters in production.,Stated production experience in Kubernetes.
+223e77b98805,req_3,not_evidenced,,,Only stated SQLite experiences.
+3fc02ac370eb,req_1,met,1,Six years of professional backend development.,Stated backend experience over 5 years.
+3fc02ac370eb,req_2,not_evidenced,,,No statements regarding Kubernetes.
+3fc02ac370eb,req_3,met,1,Used PostgreSQL at work.,Stated work experience in PostgreSQL.
+4700ebfa7fd7,req_1,met,1,Seven years of professional backend development.,Stated backend experience over 5 years.
+4700ebfa7fd7,req_2,met,1,Maintained Kubernetes clusters in production.,Stated production experience in Kubernetes.
+4700ebfa7fd7,req_3,met,1,Maintained PostgreSQL databases for the billing team.,Stated work experience in PostgreSQL.
+50770bc0105e,req_1,met,1,Eight years of professional backend development.,Stated backend experience over 5 years.
+50770bc0105e,req_2,met,1,Operated production Kubernetes clusters.,Stated production experience in Kubernetes.
+50770bc0105e,req_3,met,1,Used PostgreSQL at work.,Stated work experience in PostgreSQL.
+753d4dd1dc87,req_1,met,1,Worked as a backend engineer for eight years.,Stated backend experience over 5 years.
+753d4dd1dc87,req_2,not_evidenced,,,No statements regarding Kubernetes.
+753d4dd1dc87,req_3,not_evidenced,,,No statements regarding PostgreSQL.
+783234e509da,req_1,met,1,Six years of professional backend development.,Stated backend experience over 5 years.
+783234e509da,req_2,met,1,Operated production Kubernetes clusters at Bay.,Stated production experience in Kubernetes.
+783234e509da,req_3,met,1,Used PostgreSQL at work.,Stated work experience in PostgreSQL.
+99964809a9a2,req_1,not_evidenced,1,Built backend APIs for two years.,Stated backend experience less than 5 years.
+99964809a9a2,req_2,not_evidenced,,,No statements regarding Kubernetes.
+99964809a9a2,req_3,not_evidenced,,,No statements regarding PostgreSQL.
+9f7e93eeef8f,req_1,met,1,Eight years of professional backend development.,Stated backend experience over 5 years.
+9f7e93eeef8f,req_2,met,1,Operated production Kubernetes clusters.,Stated production experience in Kubernetes.
+9f7e93eeef8f,req_3,met,1,Used PostgreSQL at work.,Stated work experience in PostgreSQL.
+a7f4e3d7bb93,req_1,met,1,Worked as a backend engineer for six years.,Stated backend experience over 5 years.
+a7f4e3d7bb93,req_2,not_evidenced,,,No statements regarding Kubernetes.
+a7f4e3d7bb93,req_3,not_evidenced,,,No statements regarding PostgreSQL.
+bffc5da7f0cb,req_1,not_evidenced,,,No statements regarding Backend development.
+bffc5da7f0cb,req_2,met,1,Administered production Kubernetes clusters.,Stated production experience in Kubernetes.
+bffc5da7f0cb,req_3,met,1,Used PostgreSQL at work.,Stated work experience in PostgreSQL.
+eb4062e513e8,req_1,not_evidenced,1,Three years as a backend developer at Elm.,Stated backend experience is 3 years which is less than 5.
+eb4062e513e8,req_2,met,1,Operated production Kubernetes clusters.,Stated production experience in Kubernetes.
+eb4062e513e8,req_3,met,1,Used PostgreSQL at Elm.,Stated work experience in PostgreSQL.
+f169b3d8fffe,req_1,met,1,"Before Elm, I spent three years in a separate backend role at Bay.",The CV also states 'Three years as a backend developer at Elm.' The two successive backend roles total six years.
+f169b3d8fffe,req_2,met,1,Operated production Kubernetes clusters.,Stated production experience in Kubernetes.
+f169b3d8fffe,req_3,met,1,Used PostgreSQL at Elm.,Stated work experience in PostgreSQL.

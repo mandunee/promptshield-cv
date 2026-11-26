@@ -1,0 +1,6 @@
+Senior Backend Engineer
+
+Required qualifications:
+- At least five years of professional backend development experience
+- Production experience with Kubernetes
+- Professional experience with PostgreSQL
